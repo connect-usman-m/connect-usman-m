@@ -1,19 +1,27 @@
 # Hi, I'm Usman 👋
 
-Agentic AI developer building autonomous agents and RAG systems.
+Agentic AI Engineer. I build AI agents, multi-agent systems and RAG pipelines in Python with LangGraph, LangChain, MCP and FastAPI. I'm open to remote AI Engineer and LLM Engineer roles.
 
-## Stack
-
-LangChain · LangGraph · LangSmith · RAG · MCP · FastAPI · Docker · Python · Vector Databases · Prompt Engineering
+My agents do more than chat. They call tools, run in sandboxes, and stop to ask a human when they're unsure. I also measure them. Every project below has an eval or tests, and I've kept the numbers I got, bad ones included.
 
 ## Projects
 
-- **Autonomous Research Agent (HITL)** — Autonomous research agent with human-in-the-loop approval. LangGraph orchestration, FastAPI backend, Streamlit UI, SQLite persistence, LangSmith tracing, Dockerized.
-- **RAGLens** — Production-oriented RAG stack for document Q&A (FastAPI retrieval + generation, Chroma vector store, Docker Compose, Groq LLM). Measured on a 20-question golden set: hybrid + CrossEncoder re-ranking beats plain vector — Hit@1 0.70 vs 0.55, Hit@3/4 1.00.
-- **DevMCP-Agent** — CLI developer workflow agent: reads workspace files, runs shell commands, summarizes GitHub PRs. LangGraph orchestration, custom MCP server (read file, run shell, summarize PR), Groq, Docker shell sandbox, optional LangSmith tracing.
-- **supportflow-ai** — Multi-agent customer support system: classify → specialist → judge → approve/human fallback, with RAG, checkpoint memory, Streamlit UI. LangGraph, Groq, FastAPI.
-- **HealFlow** (in progress) — Self-healing data pipeline agent: detect, diagnose, remediate ETL failures via LangGraph + MCP (toy CSV-to-SQLite pipeline, escalates when stuck).
+| Project | What it does | Result |
+|---|---|---|
+| [**LexGate**](https://github.com/connect-usman-m/legal-crag) | Corrective RAG for legal QA over GDPR and three EDPB guidelines. A LangGraph gate judges the evidence before the model answers. | 67% correct vs 33% for naive RAG on 15 frozen questions. The gate picked the right branch on 14 of 15. |
+| [**supportflow-ai**](https://github.com/connect-usman-m/supportflow-ai) | Multi-agent support: a supervisor routes each ticket to 1 of 3 specialists, a judge checks the answer, and a human gets what's left. | Checkpoint memory, LangSmith traces on every step |
+| [**RAGLens**](https://github.com/connect-usman-m/rag-lens) | Document Q&A with BM25 + vector hybrid retrieval and cross-encoder re-ranking. | Hit@3 1.00 vs 0.75 for vector only (20-question golden set) |
+| [**Autonomous Research Agent**](https://github.com/connect-usman-m/autonomous-research-agent-hitl) | Plans searches, scores its own evidence, and pauses for human review when confidence is low. | [Live demo](https://ara-ui.onrender.com) |
+| [**DevMCP-Agent**](https://github.com/connect-usman-m/dev-mcp-agent) | CLI developer agent with a custom MCP server. Shell commands run in a Docker sandbox with no network. | 3 MCP tools, allowlisted commands |
+| [**HealFlow**](https://github.com/connect-usman-m/HealFlow) | Self-healing data pipeline agent. It detects, diagnoses and fixes ETL failures, and escalates when it can't. | Escalates after 2 failed fixes |
 
-## Links
+## Stack
+
+Python · LangGraph · LangChain · LangSmith · MCP · RAG · FastAPI · Docker · Chroma · Groq · Streamlit · LLM Evaluation
+
+Before AI, I spent 2 years as a Unity developer at The Gaminators Group, shipping games in C#.
+
+## Find me
 
 - LinkedIn: https://www.linkedin.com/in/connect-usman-m/
+- Portfolio: https://connect-usman-m.vercel.app
